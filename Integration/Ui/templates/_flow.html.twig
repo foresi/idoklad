@@ -6,7 +6,7 @@
 #}
 {% extends '@Ui/layout/record.html.twig' %}
 
-{% set token = csrf_token(constant('Foresi\\Idoklad\\Infrastructure\\Controller\\IdokladImportController::TOKEN')) %}
+{% set token = csrf_token(constant('Foresi\\Idoklad\\Integration\\Ui\\Controller\\IdokladImportController::TOKEN')) %}
 
 {% block actions %}
     {% if overlay() is null %}

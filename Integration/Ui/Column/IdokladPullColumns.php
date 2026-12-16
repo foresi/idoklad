@@ -6,9 +6,10 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Idoklad\Infrastructure\Column;
+namespace Foresi\Idoklad\Integration\Ui\Column;
 
 use Foresi\Idoklad\Application\View\IdokladPullLists;
+use Foresi\Idoklad\Infrastructure\Column\IdokladPullRow;
 use Foresi\Shared\Domain\View\AttributeType;
 use Foresi\Ui\Contract\Attribute;
 use Foresi\Ui\Contract\DataSource;

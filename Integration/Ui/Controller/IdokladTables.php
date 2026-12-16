@@ -6,25 +6,25 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Idoklad\Infrastructure\Controller;
+namespace Foresi\Idoklad\Integration\Ui\Controller;
 
 use Foresi\Idoklad\Application\View\IdokladHistoryLists;
 use Foresi\Idoklad\Application\View\IdokladPullLists;
 use Foresi\Idoklad\Application\View\IdokladStageLists;
 use Foresi\Idoklad\Application\View\IdokladYearLists;
-use Foresi\Idoklad\Infrastructure\Column\IdokladHistoryColumns;
 use Foresi\Idoklad\Infrastructure\Column\IdokladHistoryRow;
-use Foresi\Idoklad\Infrastructure\Column\IdokladPullColumns;
 use Foresi\Idoklad\Infrastructure\Column\IdokladPullRow;
-use Foresi\Idoklad\Infrastructure\Column\IdokladStageColumns;
 use Foresi\Idoklad\Infrastructure\Column\IdokladStageRow;
-use Foresi\Idoklad\Infrastructure\Column\IdokladYearColumns;
 use Foresi\Idoklad\Infrastructure\Column\IdokladYearRow;
+use Foresi\Idoklad\Integration\Ui\Column\IdokladHistoryColumns;
+use Foresi\Idoklad\Integration\Ui\Column\IdokladPullColumns;
+use Foresi\Idoklad\Integration\Ui\Column\IdokladStageColumns;
+use Foresi\Idoklad\Integration\Ui\Column\IdokladYearColumns;
 use Foresi\Shared\Application\View\ListDefinition;
 use Foresi\Shared\Application\View\ListSlot;
 use Foresi\Shared\Application\View\ListTablePage;
-use Foresi\Shared\Application\View\ListTables;
 use Foresi\Shared\Infrastructure\View\FilterSheet;
+use Foresi\Ui\Contract\ListTables;
 use Foresi\Ui\Contract\WorkingState;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Contracts\Translation\TranslatorInterface;
@@ -43,7 +43,6 @@ final readonly class IdokladTables
         private IdokladPullLists $pullLists,
         private IdokladStageLists $stageLists,
         private IdokladYearLists $yearLists,
-        /** @var ListTables<WorkingState> */
         private ListTables $listTable,
         private FilterSheet $filterSheet,
         private TranslatorInterface $translator,

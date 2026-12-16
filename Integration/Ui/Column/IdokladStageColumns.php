@@ -6,10 +6,11 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Idoklad\Infrastructure\Column;
+namespace Foresi\Idoklad\Integration\Ui\Column;
 
 use Foresi\Idoklad\Application\View\IdokladStageLists;
 use Foresi\Idoklad\Domain\ImportOutcome;
+use Foresi\Idoklad\Infrastructure\Column\IdokladStageRow;
 use Foresi\Shared\Domain\View\AttributeType;
 use Foresi\Ui\Contract\Attribute;
 use Foresi\Ui\Contract\DataSource;

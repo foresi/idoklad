@@ -6,7 +6,7 @@
 
 declare(strict_types=1);
 
-namespace Foresi\Idoklad\Infrastructure\Controller;
+namespace Foresi\Idoklad\Integration\Ui\Controller;
 
 use Foresi\Identity\Application\OwnerCheck;
 use Foresi\Idoklad\Application\ConnectIdoklad;
@@ -28,8 +28,9 @@ use Foresi\Idoklad\Domain\IdokladPull;
 use Foresi\Idoklad\Domain\ImportMode;
 use Foresi\Idoklad\Domain\ImportOptions;
 use Foresi\Idoklad\Domain\InvalidIdokladConnection;
+use Foresi\Idoklad\Infrastructure\Controller\IdokladScreens;
 use Foresi\Instance\Application\InstanceClock;
-use Foresi\Invoicing\Application\UndoBlocker;
+use Foresi\Invoicing\Contract\UndoBlocker;
 use Foresi\Party\Application\InstanceFirm;
 use Foresi\Party\Application\NoFirmYet;
 use Foresi\Party\Domain\LegalEntity;
